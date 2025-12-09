@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ana Sayfa - Çiçekler</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Hangi çiçek türünü seversiniz?</h1>
+    <nav>
+      <a href="index.html" class="nav-link">Ana Sayfa</a>
+      <a href="flowers.html" class="nav-link">Çiçek Türleri</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <img src="Görsel/1083.jpg" alt="Güzel bir gül" class="hero-image">
+      <div class="media">
+        <h2>Dinleyin — Doğa Sesi</h2>
+        <audio controls>
+          <source src="Ses/birds-forest-nature-445379.mp3" type="audio/mpeg">
+          Tarayıcınız audio etiketini desteklemiyor.
+        </audio>
+
+        <h2>İzleyin — Doğa Videosu</h2>
+        <video controls width="600">
+          <source src="Video/6394054-uhd_4096_2048_24fps.mp4" type="video/mp4">
+          Tarayıcınız video etiketini desteklemiyor.
+        </video>
+      </div>
+    </section>
+
+    <section class="survey">
+      <h2>Sevdiğiniz çiçeği işaretleyin</h2>
+
+      <!-- Sırasız liste + checkbox -->
+      <form id="flower-form">
+        <p>Lütfen sevdiğiniz(ler)i seçin (çoğul seçim mümkün):</p>
+        <ul class="unstyled-list">
+          <li><label><input type="checkbox" name="flowers" value="Gül"> Gül</label></li>
+          <li><label><input type="checkbox" name="flowers" value="Lale"> Lale</label></li>
+          <li><label><input type="checkbox" name="flowers" value="Ayçiçeği"> Ayçiçeği</label></li>
+          <li><label><input type="checkbox" name="flowers" value="Nergis"> Nergis</label></li>
+        </ul>
+
+        <p>Veya aşağıdaki seçeneklerden yalnızca birini seçin:</p>
+        <ol>
+          <li><label><input type="radio" name="singleFlower" value="Gül"> Gül</label></li>
+          <li><label><input type="radio" name="singleFlower" value="Lale"> Lale</label></li>
+          <li><label><input type="radio" name="singleFlower" value="Ayçiçeği"> Ayçiçeği</label></li>
+        </ol>
+
+        <button type="button" id="submit-btn">Gönder</button>
+      </form>
+
+      <div id="result" class="result"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Çiçek Projesi</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
